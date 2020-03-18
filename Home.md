@@ -1,1 +1,7 @@
-Esta es la wiki del libro Introducción a la Programación en Python. Aquí vas a encontrar tutoriales asociados al libro, como por ejemplo cómo instalar Python, cómo correr _notebooks_ en Google Colab, entre otros.
+## Sobre la Wiki
+
+Esta es la Wiki del libro Introducción a la Programación en Python. Aquí vas a encontrar tutoriales asociados al libro y otros recursos.
+
+## Recursos
+
+- 

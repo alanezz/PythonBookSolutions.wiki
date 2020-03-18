@@ -1,0 +1,1 @@
+En este tutorial hablaremos sobre cómo ejecutar un programa en Python desde la terminal. Para esto ya tienes que tener instalado Python en tu computador.

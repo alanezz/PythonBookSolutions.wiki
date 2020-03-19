@@ -20,7 +20,7 @@ Y ejecutar esa celda con `cmd/ctrl + Enter`. Deberías ver el resultado en la pa
 
 ## Importar un notebook desde GitHub a Google Colab
 
-[GitHub](https://github.com/) es una página que te permite crear repositorios en Git, que son ampliamente usados para guardar y versionar código. Nosotros tenemos publicados en nuestro [repositorio](https://github.com/alanezz/PythonBookSolutions) todas las soluciones a los capítulos del libro en forma de Notebooks. Si quieres correr estas soluciones sin instalar nada en tu computador, puedes importarlas a Google Colab.
+[GitHub](https://github.com/) es una página que te permite crear repositorios en Git, que son ampliamente usados para guardar y versionar código. Nosotros tenemos publicados en nuestro [repositorio](https://github.com/alanezz/PythonBookSolutions) todas las soluciones a los ejercicios del libro (ordenados en carpetas por cada capítulo) en forma de Notebooks. Si quieres correr estas soluciones sin instalar nada en tu computador, puedes importarlas a Google Colab.
 
 Desde la pantalla de inicio de Google Colab, o bien desde Archivo > Abrir Cuaderno vas a acceder a la pantalla que te permite crear un Notebook nuevo. Aquí tienes que ir a la opción GitHub, ya que lo importaremos desde esta página. En nuestro repositorio de GitHub tenemos un [Notebook de ejemplo](https://github.com/alanezz/PythonBookSolutions/blob/master/Example/HelloWorld.ipynb) para que pruebes la importación. Si entras al link verás que es un Notebook que contiene un programa que solamente imprime "Hello World".
 

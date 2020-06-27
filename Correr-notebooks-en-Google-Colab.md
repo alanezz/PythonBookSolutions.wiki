@@ -16,7 +16,7 @@ Para crear tu propio notebook en Google Colab puedes ingresar a [la página de G
 print('Hello World!')
 ```
 
-Y ejecutar esa celda con `cmd/ctrl + Enter`. Deberías ver el resultado en la pantalla.
+Y ejecutar esa celda con `shift + Enter`. Deberías ver el resultado en la pantalla.
 
 ## Importar un notebook desde GitHub a Google Colab
 

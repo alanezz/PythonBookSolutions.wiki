@@ -4,7 +4,7 @@ Un notebook es una aplicación que corre en tu navegador web, de forma local o e
 
 Sin embargo, nosotros utilizaremos una herramienta de Google, llamada Google Colab, que nos permite correr código en la nube. Esta herramienta es muy famosa, ya que sus notebooks permiten correr código en GPU, algo muy importante en el área de inteligencia artifical. Puedes pensar en esta herramienta como un documento en Drive para correr código. De hecho, los programas que crees en Google Colab se almacenarán en tu Drive.
 
-Estos notebooks funcionan de la siguiente forma: tú creas celdas que pueden ser de [Markdown](https://es.wikipedia.org/wiki/Markdown) (que sirven para escribir el texto de los notebooks) o celdas de Python. Para ejecutar las celdas debes presionar `cmd + Enter` en OSX o `ctrl + Enter` Windows o Linux.
+Estos notebooks funcionan de la siguiente forma: tú creas celdas que pueden ser de [Markdown](https://es.wikipedia.org/wiki/Markdown) (que sirven para escribir el texto de los notebooks) o celdas de Python. Para ejecutar las celdas debes presionar `shift + Enter`.
 
 Si quieres aprender en detalle cómo usar un Jupyter Notebook, puedes leer la [documentación oficial](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/What%20is%20the%20Jupyter%20Notebook.html#).
 
